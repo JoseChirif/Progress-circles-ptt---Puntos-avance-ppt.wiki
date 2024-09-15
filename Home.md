@@ -1,4 +1,4 @@
-This wiki will give you photo instructions to use the macros. Click in the sidebar!
+This wiki will give you photo instructions to use the macros. Click in the sidebar on the right!
 
 -----
 # INICIO
