@@ -4,7 +4,7 @@ Ex, View of the **Slide 2 of 5:**
 
 This wiki will give you instructions to use the macros. Click in the sidebar on the right!
 
-[To start the instructions, click here]()
+[To start the instructions, click here](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/1.-Enable-Developer-Tab)
 
 -----
 ## INICIO
@@ -14,4 +14,4 @@ Por ejemplo en la **diapositiva 2 de 5** se ve así:
 
 En este wiki encontrarás las instrucciones graficas para el uso de estas macros. ¡Haz click en el menú lateral de la derecha!
 
-[Para iniciar en el manual puedes hacer click aquí]()
+[Para iniciar en el manual puedes hacer click aquí](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/1.-Activar-la-pesta%C3%B1a-programador)
