@@ -11,7 +11,7 @@
 - [4. Parameters and macros](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/4.-Parameters-and-macros)
    - [Progress circles](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/4.-Parameters-and-macros#progress-circles)
    - [Parameters](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/4.-Parameters-and-macros#parameters)
-   - [Maros](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/4.-Parameters-and-macros#macros)
+   - [Macros](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/4.-Parameters-and-macros#macros)
 
 - [5. Draw progress circles - Recap](https://github.com/JoseChirif/Progress-circles-ptt---Puntos-avance-ppt/wiki/5.-Draw-progress-circles---Recap)
 
